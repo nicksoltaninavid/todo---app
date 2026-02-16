@@ -58,3 +58,5 @@ Below is a preview image from the custom animation used in this project:
 https://nicksoltaninavid.github.io/todo---app/
 
 Experience the full functionality, including the custom empty state animation and digital illustration.
+
+![Todo App Preview](todo-app-preview.png.jpg)
