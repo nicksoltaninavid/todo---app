@@ -36,7 +36,7 @@ This project combines **JavaScript logic**, **motion design**, and **original di
 
 Below is a preview image from the custom animation used in this project:
 
-![Hand & Pen Digital Illustration](assets/Comp1.mp4)
+![Hand & Pen Digital Illustration](Comp1.mp4)
 > 📌 The hand and pen illustration shown above is an original **digital painting** created and animated by me.
 
 ---
