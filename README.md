@@ -52,3 +52,9 @@ Below is a preview image from the custom animation used in this project:
 
 ## 📁 Project Structure
 
+## 🔗 Live Demo
+
+👉 **View the live project here:**  
+https://nicksoltaninavid.github.io/todo---app/
+
+Experience the full functionality, including the custom empty state animation and digital illustration.
